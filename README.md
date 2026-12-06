@@ -2,8 +2,9 @@
 
 <h1 align="center">
   MISSARI 
-![Profile Views](https://komarev.com/ghpvc/?username=missarii&base=500000&color=blueviolet)
 </h1>
+
+![Profile Views](https://komarev.com/ghpvc/?username=missarii&base=500000&color=blueviolet)
 
 
 
