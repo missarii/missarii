@@ -4,9 +4,9 @@
   MISSARI
 </h1>
 
-<h2 align="center">
+<p align="center">
 ![Profile Views](https://komarev.com/ghpvc/?username=missarii&base=500000&color=blueviolet)
-</h2>
+</p>
 
 
 <h3 align="center">Technology Entrepreneur | Software Architect | AI Systems Engineer</h3>
