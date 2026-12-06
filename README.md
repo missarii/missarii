@@ -4,11 +4,6 @@
   MISSARI 
 </h1>
 
-![Profile Views](https://komarev.com/ghpvc/?username=missarii&base=500000&color=blueviolet)
-
-
-
-
 
 <h3 align="center">Technology Entrepreneur | Software Architect | AI Systems Engineer</h3>
 <h4 align="center">Founder @ Heinrich AI & Mi-Stack | Co-Founder @ Daral Live</h4>
